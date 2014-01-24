@@ -14,4 +14,6 @@
 
 Alternative way to build test releases is updating this shell script:
 
+* https://github.com/cytoscape/cytoscape-scripts/blob/develop/deploy_installers.sh
+
 This script contains machine-specific hard-coded values, and you need to understand and modify the code to run on your machine.
