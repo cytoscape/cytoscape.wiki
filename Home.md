@@ -10,8 +10,8 @@
 1. CD to `gui-distribution/packaging`
 1. Run `mvn clean install`
 1. CD to `target/install4j` and check you have installers for each platform
-1. CD to `gui-distribution/packaging` and run `sign-dmg.sh 'your account'`
+1. (Optional you need Apple developer account and Mac to do this!) CD to `gui-distribution/packaging` and run `sign-dmg.sh 'your account'` and check you have signed dmg in `signed` directory
 
 Alternative way to build test releases is updating this shell script:
 
-This script contains machine-specific hard-coded values, but you can use 
+This script contains machine-specific hard-coded values, and you need to understand and modify the code to run on your machine.
