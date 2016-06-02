@@ -1,35 +1,50 @@
-This is assuming you have already cloned the repositories and can get a successful build on the command line using maven.
+This is assuming you have already [followed the README](https://github.com/cytoscape/cytoscape) to clone the repositories and can get a successful build on the command line using maven.
+
+### Installing Eclipse and Adding Git Repo
 * Download latest version of eclipse, probably “eclipse for java developers”, from eclipse.org/downloads.
 * Unpack the archive and run eclipse.
-* Go to the git perspective.
-* In the Git Repositories view select “Add an existing local git repository”.
-* In the Directory field enter /your/path/to/git/cytoscape/cytoscape, then click the Search field. (you may need to check the “look for nested repositories” checkbox”).
-* Select all the cytoscape repositories and click Finish.
-* Before you can import the projects into eclipse you need to install the maven-git bridge plugin.
-* Go to File > Import…
-* Select Maven > Check out Maven projects from SCM”
-* In the dialog click the link that says “Find more SCM connectors in the m2e marketplace”
-* Find and install “m2e-egit”.
-* Restart eclipse
-* No go back to the git perspective.
+* Go to the git perspective: ```Window > Perspective > Open Perspective…```.
+* In the ```Git Repositories``` view, select ```Add an existing local git repository to this view``` from the icon options.
+* In the ```Directory``` field, enter /your/path/to/git/cytoscape/cytoscape, then click the ```Search``` button. (you may need to check the ```look for nested repositories``` checkbox). ***Make sure to choose the _second_ level cytoscape directory***.
+* Select all the cytoscape repositories and click ```Finish```. The Git Repositories view should now look something like this:
+![](https://cloud.githubusercontent.com/assets/1418193/15755424/988d040a-28b1-11e6-88a8-9029d8b33329.png)
+
+### Maven plugin for Eclipe
+Before you can import the projects into eclipse you need to install the maven-git bridge plugin.
+* Go to ```File > Import…```.
+* Select ```Maven > Check out Maven projects from SCM```.
+* In the dialog click the link that says ```Find more SCM connectors in the m2e marketplace```.
+* Find and install ```m2e-egit```.
+* Restart Eclipse.
+
+### Import Maven Projects
+* No go back to the Git perspective.
 * We’ll start by importing the API projects.
-* Expand the “api” repository
-* Right click on the Working Tree node
-* Select “Import Maven Projects”
-* Select all the projects and click finish.
-* If you go to the Package Explorer in the Java perspective you should see all the projects, and there shouldn’t be any compile errors.
-* However, the maven importer sets up the projects as maven projects, but does not set them up properly as git projects.
-* Delete all the projects you just imported (no I’m not joking) (no don’t delete contents on disk).
-* Now go back to the git perspective and right click on the Working Tree node in the api repository again. This time select “Import Projects”
+ * Expand the ```api``` repository
+ * Right click on the ```Working Tree``` directory
+ * Select ```Import Maven Projects…```
+ * Select all the projects and click finish.
+![](https://cloud.githubusercontent.com/assets/1418193/15755663/a5c26c72-28b2-11e6-96c2-16651b76e9e3.png)
+* If you go to the ```Package Explorer``` in the Java perspective you should see all the projects, and there shouldn’t be any compile errors. _Note: it may take a minute for the folder icons to acquire the maven "M"._  You can find most Eclipse icons described [here](http://help.eclipse.org/mars/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/ref-icons.htm).
+* The maven importer sets up the projects as maven projects, but does not set them up properly as git projects.
+* Delete all the projects you just imported (no, I’m not joking), but ***do not *** delete contents on disk.
+![](https://cloud.githubusercontent.com/assets/1418193/15755974/09656990-28b4-11e6-96ad-d32a4abbcc66.png)
+* Click ```Continue``` to ignore warning about git sync state of the ```api-parent``` project.
+![](https://cloud.githubusercontent.com/assets/1418193/15755985/1099ff64-28b4-11e6-8f1d-222b5e494fed.png)
+* Now go back to the git perspective and right click on the Working Tree node in the api repository again. This time select ```Import Projects…``` (_not_ ```Import Maven Projects…```).
 * Select “import existing eclipse projects” and click next.
 * Select all the projects and click Finish.
-* Back in the project explorer you should now have perfectly functional Java/Maven/Git projects.
-* Repeat the process for the impl repository, and maybe also the app repository, you probably don’t need the other ones.
-* Everything should work fine, content assist, debugging, etc…
-* If you are curious why the “double import”… As far as I can tell the m2e-egit importer does not actually set up the git connection properly. But when you import the projects the first time it has the side effect of creating the .project files. After deleting the projects you can import them again as regular eclipse projects because the .project files are there. The normal importer appears to set things up correctly.
-* Some Extras:
-* The app repository has some extra quirks because it uses submodules. Expand the “Submodules” node and make sure each core app is on the master branch. If not right click on each one and select checkout and then select the master branch. You can then import them using the above process.
-* Sometimes you get double-hits when doing a file search. If this becomes annoying you can delete (or just close) the xxx-parent projects. In fact you don’t really need anything that doesn’t end in -api or -impl.
-* To check out code from git select all the cytoscape repositories, right click and select Pull. There’s an extra step to check out code for core-apps, expand the Submodules node and select all the core apps, then right click and select Pull.
-* The “Git Staging” view is where you will do most of your work with git.
-* Egit is pretty complicated, I’ll leave it up to you to figure it out, if you have any egit specific questions feel free to ask.
+
+### Review and Repeat
+Back in the ```Package Explorer``` you should now have perfectly functional Java/Maven/Git projects for the ```api``` repo. Repeat the process for the ```impl``` repository, and maybe also the ```app``` repository, you probably don’t need the other ones. Everything should work as you'd expect in Eclipse, e.g., content assist, debugging, etc... Although, sometimes you get double-hits when doing a file search. If this becomes annoying you can delete (or just close) the xxx-parent projects. In fact, you don’t really need anything that doesn’t end in -api or -impl.
+
+Note: The ```app``` repository has some extra quirks because it uses submodules. Expand the ```Submodules``` node and make sure each core app is on the master branch. If not right-click on each one and select checkout and then select the master branch. You can then import them using the above process.
+
+If you are curious why the “double import" steps, as far as I can tell the m2e-egit importer does not actually set up the git connection properly. But when you import the projects the first time it has the side effect of creating the .project files. After deleting the projects you can import them again as regular eclipse projects because the .project files are there. The normal importer appears to set things up correctly.
+
+### Git Management in Eclipse
+* To check out code from git select all the cytoscape repositories, right click and select Pull. There’s an extra step to check out code for core-apps, expand the ```Submodules``` node and select all the core apps, then right click and select Pull.
+* The ```Git Staging``` view is where you will do most of your work with git.
+* Egit is pretty complicated, I’ll leave it up to you to figure it out, if you have any egit specific questions feel free to ask on [cytoscape-helpdesk](https://groups.google.com/forum/?fromgroups#!forum/cytoscape-helpdesk).
+
+
