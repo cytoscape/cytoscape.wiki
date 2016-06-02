@@ -45,6 +45,6 @@ If you are curious why the “double import" steps, as far as I can tell the m2e
 ### Git Management in Eclipse
 * To check out code from git select all the cytoscape repositories, right click and select Pull. There’s an extra step to check out code for core-apps, expand the ```Submodules``` node and select all the core apps, then right click and select Pull.
 * The ```Git Staging``` view is where you will do most of your work with git.
-* Egit is pretty complicated, I’ll leave it up to you to figure it out, if you have any egit specific questions feel free to ask on [cytoscape-helpdesk](https://groups.google.com/forum/?fromgroups#!forum/cytoscape-helpdesk).
+* Egit is pretty complicated. [Here is a link to their user guide](http://wiki.eclipse.org/EGit/User_Guide).  
 
 
