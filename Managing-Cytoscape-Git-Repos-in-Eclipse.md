@@ -9,7 +9,7 @@ This is assuming you have already [followed the README](https://github.com/cytos
 * Select all the cytoscape repositories and click ```Finish```. The Git Repositories view should now look something like this:
 ![](https://cloud.githubusercontent.com/assets/1418193/15755424/988d040a-28b1-11e6-88a8-9029d8b33329.png)
 
-### Maven plugin for Eclipe
+### Maven plugin for Eclipse
 Before you can import the projects into eclipse you need to install the maven-git bridge plugin.
 * Go to ```File > Import…```.
 * Select ```Maven > Check out Maven projects from SCM``` and click Next.
@@ -23,7 +23,7 @@ Before you can import the projects into eclipse you need to install the maven-gi
  * Expand the ```api``` repository
  * Right click on the ```Working Tree``` directory
  * Select ```Import Maven Projects…```
- * Select all the projects and click finish.
+ * Select all the projects and click Finish -- loading projects may take a while.
 ![](https://cloud.githubusercontent.com/assets/1418193/15755663/a5c26c72-28b2-11e6-96c2-16651b76e9e3.png)
 * If you go to the ```Package Explorer``` in the Java perspective you should see all the projects, and there shouldn’t be any compile errors. _Note: it may take a minute for the folder icons to acquire the maven "M"._  You can find most Eclipse icons described [here](http://help.eclipse.org/mars/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/ref-icons.htm).
 * The maven importer sets up the projects as maven projects, but does not set them up properly as git projects.
