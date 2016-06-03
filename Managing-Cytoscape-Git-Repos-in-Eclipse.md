@@ -12,13 +12,13 @@ This is assuming you have already [followed the README](https://github.com/cytos
 ### Maven plugin for Eclipe
 Before you can import the projects into eclipse you need to install the maven-git bridge plugin.
 * Go to ```File > Import…```.
-* Select ```Maven > Check out Maven projects from SCM```.
+* Select ```Maven > Check out Maven projects from SCM``` and click Next.
 * In the dialog click the link that says ```Find more SCM connectors in the m2e marketplace```.
-* Find and install ```m2e-egit```.
+* Find and select ```m2e-egit```, then install by clicking Finish and then clicking through subsequent dialogs.
 * Restart Eclipse.
 
 ### Import Maven Projects
-* No go back to the Git perspective.
+* Now go back to the Git perspective.
 * We’ll start by importing the API projects.
  * Expand the ```api``` repository
  * Right click on the ```Working Tree``` directory
