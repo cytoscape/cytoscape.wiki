@@ -5,7 +5,7 @@ This is assuming you have already [followed the README](https://github.com/cytos
 * Unpack the archive and run eclipse.
 * Go to the git perspective: ```Window > Perspective > Open Perspective…```.
 * In the ```Git Repositories``` view, select ```Add an existing local git repository to this view``` from the icon options.
-* In the ```Directory``` field, enter /your/path/to/git/cytoscape/cytoscape, then click the ```Search``` button. (you may need to check the ```look for nested repositories``` checkbox). ***Make sure to choose the _second_ level cytoscape directory***.
+* In the ```Directory``` field, enter /your/path/to/git/cytoscape/cytoscape, then click the ```Search``` button. (you may need to check the ```look for nested repositories``` checkbox). ***Make sure to choose the _second_ level cytoscape directory -- cytoscape/cytoscape***.
 * Select all the cytoscape repositories and click ```Finish```. The Git Repositories view should now look something like this:
 ![](https://cloud.githubusercontent.com/assets/1418193/15755424/988d040a-28b1-11e6-88a8-9029d8b33329.png)
 
