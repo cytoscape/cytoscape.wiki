@@ -49,6 +49,7 @@ Now that you have dozens of projects ```-api``` and ```-impl``` littering your P
 * In the creation dialog, move all the projects files you've imported above into this new working set. You might name it somethings like, "Cytoscape3Git", for example.
 * Via the pulldown icon in the upper-right of the Package Explorer, choose ```Top Level Elements > Working Sets```. You should now see your Cytoscape3Git working set, plus "Other Projects" and any other working sets you've made previously.
 * Now you have all the relevant cytoscape project folders in one place. You can now easily see if you have local changes within any of the nested repos of the Cytoscape project from this view.
+
 ![](https://cloud.githubusercontent.com/assets/1418193/15796483/2f63eb1c-29b3-11e6-8b74-a22969feb5f1.png)
 
 ### Git Management in Eclipse
