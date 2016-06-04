@@ -37,20 +37,19 @@ Before you can import the projects into eclipse you need to install the maven-gi
 * Select all the projects and click Finish.
 
 ### Review and Repeat
-Back in the ```Package Explorer``` you should now have perfectly functional Java/Maven/Git projects for the ```api``` repo. Repeat the process for the ```impl``` repository, and maybe also the ```apps``` repository -- you probably don’t need the other ones. Everything should work as you'd expect in Eclipse (e.g., content assist, debugging, etc.), although sometimes you get double-hits when doing a file search. If this becomes annoying you can delete (or just close) the xxx-parent projects. In fact, you don’t really need anything that doesn’t end in -api or -impl.
+Back in the ```Package Explorer``` you should now have perfectly functional Java/Maven/Git projects for the ```api``` repo. Repeat the process for the ```impl``` repository, and maybe also the ```apps``` repository -- you probably don’t need the other ones. Everything should work as you'd expect in Eclipse (e.g., content assist, debugging, etc.), although sometimes you get double-hits when doing a file search. If this becomes annoying you can delete (or just close) the xxx-parent projects. In fact, you don’t really need anything that does _not_ end in -api or -impl.
 
 Note: You get the ```apps``` repo by running ```./cy.sh apps``` ([see main readme](https://github.com/cytoscape/cytoscape). The ```apps``` repository has some extra quirks because it uses submodules. Expand the ```Submodules``` node and make sure each core app is on the master branch. If not right-click on each one and select checkout and then select the master branch. You can then import them using the above process.
 
 If you are curious why the “double import" steps, as far as I can tell the m2e-egit importer does not actually set up the git connection properly. But when you import the projects the first time it has the side effect of creating the .project files. After deleting the projects you can import them again as regular eclipse projects because the .project files are still there. The normal importer appears to set things up correctly.
 
 ### Package Management in Eclipse
-Now that you have dozens of closed ```-api``` and ```-impl``` projects littering your Package Explorer in Eclipse and two or three important projects, like ```api-parent``` and ```impl-parent``` scattered and buried among your other projects, you may want to tidy things up a bit:
+Now that you have dozens of projects ```-api``` and ```-impl``` littering your Package Explorer in Eclipse and two or three closed parent projects, scattered among your other potential projects in Eclipse, you may want to tidy things up a bit:
 * Create a new working set with ```File > New > Java Working Set```. 
 * In the creation dialog, move all the projects files you've imported above into this new working set. You might name it somethings like, "Cytoscape3Git", for example.
 * Via the pulldown icon in the upper-right of the Package Explorer, choose ```Top Level Elements > Working Sets```. You should now see your Cytoscape3Git working set, plus "Other Projects" and any other working sets you've made previously.
-* Next, via the same pulldown icon, choose ```Filters``` and select ```Closed projects``` to be excluded from view.
-* Now you have your two or three parent project folders in one place without any clutter from the closed projects. You can now easily see if you have local changes within any of the nested repos of the Cytoscape project.
-![](https://cloud.githubusercontent.com/assets/1418193/15764559/94436324-28e0-11e6-85f0-9a4bd072f697.png)
+* Now you have all the relevant cytoscape project folders in one place. You can now easily see if you have local changes within any of the nested repos of the Cytoscape project from this view.
+![](https://cloud.githubusercontent.com/assets/1418193/15796483/2f63eb1c-29b3-11e6-8b74-a22969feb5f1.png)
 
 ### Git Management in Eclipse
 * To check out code from git, select the Git perspective, select all the cytoscape repositories, right click and select Pull. There’s an extra step to check out code for core-apps, expand the ```Submodules``` node and select all the core apps, then right click and select Pull.
