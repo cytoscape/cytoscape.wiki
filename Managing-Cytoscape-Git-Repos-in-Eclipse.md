@@ -50,7 +50,7 @@ Now that you have dozens of projects ```-api``` and ```-impl``` littering your P
 * Via the pulldown icon in the upper-right of the Package Explorer, choose ```Top Level Elements > Working Sets```. You should now see your Cytoscape3Git working set, plus "Other Projects" and any other working sets you've made previously.
 * Now you have all the relevant cytoscape project folders in one place. You can now easily see if you have local changes within any of the nested repos of the Cytoscape project from this view.
 
-![](https://cloud.githubusercontent.com/assets/1418193/15796483/2f63eb1c-29b3-11e6-8b74-a22969feb5f1.png)
+![](https://cloud.githubusercontent.com/assets/1418193/15796685/b9ccafc4-29b7-11e6-8267-7cff561ca7a7.png)
 
 ### Git Management in Eclipse
 * To check out code from git, select the Git perspective, select all the cytoscape repositories, right click and select Pull. There’s an extra step to check out code for core-apps, expand the ```Submodules``` node and select all the core apps, then right click and select Pull.
