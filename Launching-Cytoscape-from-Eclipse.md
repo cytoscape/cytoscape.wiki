@@ -7,3 +7,69 @@
 * Directly using a regular launch configuration
   * Harder to set up, easier to launch, supports full-speed debug, supports YourKit profiler launch, recommended for core developers
 
+## External Tool Launch Configuration
+
+Instructions are available on the App Dev Ladder:
+http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder/Launch_And_Debug_From_Eclipse
+
+## Regular Launch Configuration
+
+These instructions work on Mac and should work on Linux. Windows is probably similar.
+
+* Start by building Cytoscape from source.
+* Launch Cytoscape normally using the cytoscape.sh script. Or if you already have an external tool launch configuration use it to launch cytoscape.
+  * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/cytoscape.sh`
+* Open a Terminal
+* Run this command
+  * `ps -A | grep java`
+
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/01.png)
+
+* This will show the command that the cytoscape.sh script generates. We will create an eclipse launch config from this command.
+  * If there is more than one java process Cytoscape is the one that ends with org.cytoscape.launcher.internal.Launcher
+* Go to eclipse, click the little down arrow next to the run button, and select Run Configurations…
+  * This will open the Run Configuations Dialog
+
+<img src="https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/02.png" width="350">
+
+* Click on “Java Application” and click the “New” button on the little toolbar above it.
+
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/03.png)
+
+* Click on the Main tab (probably already open)
+* Give the run configuration a name such as “Cytoscape_HEAD”
+* In the “Main class” field enter the following:
+  * `org.cytoscape.launcher.internal.Launcher`
+* Click on the Arguments tab
+* Go back to the terminal
+* Select all the VM arguments from the command (starting at -Xms2048M and up to but not including the -classpath argument)
+
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/04.png)
+
+* Copy-paste the arguments into the “VM arguments” text area in the eclipse run configurations dialog.
+
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/05.png)
+
+* Add the following argument to the VM arguments (very important!!!)
+  * `-Dkaraf.lock=false`
+* Click on the Classpath tab
+* Click on “Bootstrap Entries”
+* Click on “Add External JARs…”
+
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/06.png)
+
+* Navigate to 
+  * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib`
+* Select the following jar files
+  * `karaf-jass-boot.jar`
+  * `karaf-jmx-boot.jar`
+  * `karaf-launcher-3.6.0-SNAPSHOT.jar`
+  * `karaf-org.osgi.core.jar`
+  * `karaf.jar`
+
+<img src="https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/07.png" width="550">
+
+* Click Apply
+* Click Run
+
+You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy :)
