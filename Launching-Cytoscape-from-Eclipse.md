@@ -73,3 +73,7 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Click Run
 
 You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy :)
+
+## Known Issues
+
+Some apps that rely on JavaFX may throw exceptions when attempting to load JavaFX classes.
