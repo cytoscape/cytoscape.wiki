@@ -28,6 +28,9 @@ Before you can import the projects into eclipse you need to install the maven-gi
 * If you go to the ```Package Explorer``` in the Java perspective you should see all the projects, and there shouldn’t be any compile errors. _Note: it may take a minute for the folder icons to acquire the maven "M"._  You can find most Eclipse icons described [here](http://help.eclipse.org/mars/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/ref-icons.htm).
 * If the ```Package Explorer``` shows compilation errors, it could be that the ```api``` repository has a defective ```taglets``` sub-project. Close the ```taglets``` project and rebuild via ```Project > Clean```.
 * The maven importer sets up the projects as maven projects, but does not set them up properly as git projects.
+
+## _**This step is no longer required since the Oxygen release of Eclipse.  If you are current, skip down to "Review and Repeat"**_
+
 * Delete all the projects you just imported (no, I’m not joking), but ***do not *** delete contents on disk.
 ![](https://cloud.githubusercontent.com/assets/1418193/15755974/09656990-28b4-11e6-96ad-d32a4abbcc66.png)
 * Click ```Continue``` to ignore warning about git sync state of the ```api-parent``` project.
