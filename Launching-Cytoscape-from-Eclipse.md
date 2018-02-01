@@ -65,11 +65,12 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Navigate to 
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/boot`
 * Select the following jar files
-  * `karaf-jass-boot.jar`
-  * `karaf-jmx-boot.jar`
-  * `karaf-launcher-3.6.0-SNAPSHOT.jar`
-  * `karaf-org.osgi.core.jar`
-  * `karaf.jar`
+  * `branding-3.7.0-SNAPSHOT.jar`
+  * `org.apache.karaf-launcher-3.7.0-SNAPSHOT.jar`
+  * `org.apache.karaf-diagnostic-boot-4.2.0-SNAPSHOT.jar`
+  * `org.apache.karaf-jass-boot-4.2.0-SNAPSHOT.jar`
+  * `org.apache.karaf.main-4.2.0-SNAPSHOT.jar`
+  * `org.osgi.core-6.0.0.jar`
 
 <img src="https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/07.png" width="550">
 
