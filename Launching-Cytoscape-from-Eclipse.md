@@ -57,9 +57,9 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Click on “Add External JARs…”
 
 ![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/06.png)
-
+**Note:  these instructions changed for v3.7 with karaf update**
 * Navigate to 
-  * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib`
+  * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/boot`
 * Select the following jar files
   * `karaf-jass-boot.jar`
   * `karaf-jmx-boot.jar`
