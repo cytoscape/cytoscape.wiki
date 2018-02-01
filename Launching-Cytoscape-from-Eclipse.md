@@ -22,13 +22,11 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Open a Terminal
 * Run this command
   * `ps -A | grep java`
-
-![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/01.png)
-**Ubuntu Note: 
-On Ubuntu, the ps command doesn't output the full command line arguments for a process, so I had to get the java process PID (in my case, 37012 ) and then do this:
-
-ps -fp 37012 -w > cytoscape_process.txt
+  * Ubuntu Note: On Ubuntu, the ps command doesn't output the full command line arguments for a process, so I had to get the java process PID (in my case, 37012 ) and then do this:
+`ps -fp 37012 -w > cytoscape_process.txt`
 **
+![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/01.png)
+
 
 
 * This will show the command that the cytoscape.sh script generates. We will create an eclipse launch config from this command.
