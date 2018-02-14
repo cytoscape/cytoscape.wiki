@@ -229,6 +229,7 @@ make nopyc
 
 # Known ERROR notifications
  1. ```MultipleObjectsReturned: get() returned more than one AppDownloadsByGeoLoc -- it returned 2! ```
+
    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
 
@@ -251,6 +252,7 @@ make nopyc
    ```
 
  2. ```MultipleObjectsReturned: get() returned more than one ReleaseDownloadsByDate -- it returned 2! ```
+
    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
 
