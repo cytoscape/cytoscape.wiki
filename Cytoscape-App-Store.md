@@ -185,12 +185,12 @@ SITE_DIR filejoin(SITE_PARENT_DIR, 'CyAppStore')
 
  1. ```/var/www/CyAppStore/settings.py```
   This file is pretty complicated. But if you've checked everything at this point, here's some ways to pinpoint problems in ```settings.py```.
-   a. If you're getting an HTTP 500 error, you can get the stack trace by turning on debug mode then reloading the page. Note that debug mode exposes sensitive information about the site to the public. Make sure to keep debug mode off as much as possible. Change to following line to ```True```:
+    a. If you're getting an HTTP 500 error, you can get the stack trace by turning on debug mode then reloading the page. Note that debug mode exposes sensitive information about the site to the public. Make sure to keep debug mode off as much as possible. Change to following line to ```True```:
    ```
 DEBUG False
 ```
 
-   a. You can poke at the code by running a Python shell. Enter this command at the shell prompt in the same directory as ```settings.py```:
+    b. You can poke at the code by running a Python shell. Enter this command at the shell prompt in the same directory as ```settings.py```:
    ```
 python manage.py shell
 ```
@@ -200,7 +200,7 @@ from apps.models import App
 App.objects.all()
 ```
 
-   a. The SQL database settings are specified by the ```DATABASES``` variable:
+    c. The SQL database settings are specified by the ```DATABASES``` variable:
    ```
 DATABASES {
         'default': deploy_database
@@ -216,24 +216,23 @@ deploy_database {
 }
 ```
 
-   a. If you're getting database errors, enter this command at the shell prompt in the same directory as ```settings.py```:
+    d. If you're getting database errors, enter this command at the shell prompt in the same directory as ```settings.py```:
    ```
 python manage.py dbshell
 ```
    If you're able to get a SQL prompt, that means Django can connect to the SQL database.
 
-   a. If you make changes to a Python file but you're not seeing the changes taking effect, you may have to delete all the ```.pyc``` files. To do so, type this:
+    e. If you make changes to a Python file but you're not seeing the changes taking effect, you may have to delete all the ```.pyc``` files. To do so, type this:
    ```
 make nopyc
 ```
 
 # Known ERROR notifications
- 1. ```MultipleObjectsReturned: get() returned more than one AppDownloadsByGeoLoc -- it returned 2! ```
+ 1. MultipleObjectsReturned: get() returned more than one AppDownloadsByGeoLoc -- it returned 2! 
 
-   a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
+    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
-
-   b. list any duplicate country entries per app
+    b. list any duplicate country entries per app
    ```
    select app_id, geoloc_id, count(*) as c 
    from download_appdownloadsbygeoloc 
@@ -241,7 +240,7 @@ make nopyc
    group by app_id,geoloc_id having c > 1;
    ```
 
-   c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
+    c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
    ```
    delete from download_appdownloadsbygeoloc where id in 
    (select max from (select MAX(id) as max, app_id, geoloc_id, count(*) as c 
@@ -251,12 +250,11 @@ make nopyc
    as T);
    ```
 
- 2. ```MultipleObjectsReturned: get() returned more than one ReleaseDownloadsByDate -- it returned 2! ```
+ 2. MultipleObjectsReturned: get() returned more than one ReleaseDownloadsByDate -- it returned 2! 
 
-   a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
+    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
-
-   b. list any duplicate country entries per app
+    b. list any duplicate country entries per app
    ```
    select release_id, download_releasedownloadsbydate.when, count(*) as c 
    from download_releasedownloadsbydate 
@@ -264,7 +262,7 @@ make nopyc
    group by release_id,download_releasedownloadsbydate.when having c > 1;
    ```
 
-   c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
+    c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
    ```
    delete from download_releasedownloadsbydate where id in 
    (select max from (select MAX(id) as max, release_id, download_releasedownloadsbydate.when, count(*) as c 
@@ -289,33 +287,33 @@ make nopyc
 # App Store Test Protocol
 
  1. Does the front page load?
- 1. Does "All Apps" load?
-     1. Does sorting work as expected?
- 1. Does a category load?
- 1. Does a 2.x plugin page load? (e.g. `/apps/psicquicuniversalclient`)
-     1. Does plugin downloading work?
-     1. Does "Search for posts" work?
-     1. Does ratings work?
- 1. Does a 3.x app page load? (e.g. `/apps/cluego`)
-     1. Do release downloads work?
-     1. When a release is downloaded, is it reflected in the stats page?
- 1. Does app page editing work?
-     1. Icon?
-     1. Any link field?
-     1. Details editing?
-     1. Deleting a 3.0 release?
-         1. Does the release still show in the download stats?
-         1. Does the release no longer show in the app page?
-         1. Does the release no longer show in the backend?
-         1. Does depending on the deleted release fail?
-         1. Does submitting a jar with the same name and version succeed?
- 1. Does search work?
- 1. Do app author pages work? (e.g. `/apps/with_author/John%20"Scooter"%20Morris`)
- 1. Does the "About" page load?
- 1. Does the "Contact Us" page load and work?
- 1. Does the `/backend/all_apps` page work?
-     1. Does it refer accurately to icon and release URLs?
- 1. Do the admin pages load?
+ 2. Does "All Apps" load?
+     a. Does sorting work as expected?
+ 3. Does a category load?
+ 4. Does a 2.x plugin page load? (e.g. `/apps/psicquicuniversalclient`)
+     a. Does plugin downloading work?
+     b. Does "Search for posts" work?
+     c. Does ratings work?
+ 5. Does a 3.x app page load? (e.g. `/apps/cluego`)
+     a. Do release downloads work?
+     b. When a release is downloaded, is it reflected in the stats page?
+ 6. Does app page editing work?
+     a. Icon?
+     b. Any link field?
+     c. Details editing?
+     d. Deleting a 3.0 release?
+         i. Does the release still show in the download stats?
+         ii. Does the release no longer show in the app page?
+         iii. Does the release no longer show in the backend?
+         iv. Does depending on the deleted release fail?
+         v. Does submitting a jar with the same name and version succeed?
+ 7. Does search work?
+ 8. Do app author pages work? (e.g. `/apps/with_author/John%20"Scooter"%20Morris`)
+ 9. Does the "About" page load?
+ 10. Does the "Contact Us" page load and work?
+ 11. Does the `/backend/all_apps` page work?
+     a. Does it refer accurately to icon and release URLs?
+ 12. Do the admin pages load?
 
 ## App Submission Test Protocol
 
