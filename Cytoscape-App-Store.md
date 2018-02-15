@@ -183,31 +183,26 @@ SITE_DIR filejoin(SITE_PARENT_DIR, 'CyAppStore')
 ```
   Then check if the variables ```SITE_PARENT_DIR``` and ```SITE_DIR``` are correct.
 
- 1. ```/var/www/CyAppStore/settings.py```
+1. ```/var/www/CyAppStore/settings.py```
   This file is pretty complicated. But if you've checked everything at this point, here's some ways to pinpoint problems in ```settings.py```.
-    a. If you're getting an HTTP 500 error, you can get the stack trace by turning on debug mode then reloading the page. Note that debug mode exposes sensitive information about the site to the public. Make sure to keep debug mode off as much as possible. Change to following line to ```True```:
-   ```
-DEBUG False
-```
 
-    b. You can poke at the code by running a Python shell. Enter this command at the shell prompt in the same directory as ```settings.py```:
-   ```
-python manage.py shell
-```
+  a. If you're getting an HTTP 500 error, you can get the stack trace by turning on debug mode then reloading the page. Note that debug mode exposes sensitive information about the site to the public. Make sure to keep debug mode off as much as possible. Change to following line to ```True```:```DEBUG False```
+
+  b. You can poke at the code by running a Python shell. Enter this command at the shell prompt in the same directory as ```settings.py```:```python manage.py shell```
    You can check to see if the site's code is working correctly without having debug mode on. For example, to see if the list of all apps is working,  enter this into the Python interpreter:
-   ```
+```
 from apps.models import App
 App.objects.all()
 ```
 
-    c. The SQL database settings are specified by the ```DATABASES``` variable:
-   ```
+  c. The SQL database settings are specified by the ```DATABASES``` variable:
+```
 DATABASES {
         'default': deploy_database
 }
 ```
    Make sure that ```'default'``` is pointing to the correct dictionary:
-   ```
+```
 deploy_database {
         'ENGINE':   'django.db.backends.mysql',
         'NAME':     ...
@@ -216,61 +211,55 @@ deploy_database {
 }
 ```
 
-    d. If you're getting database errors, enter this command at the shell prompt in the same directory as ```settings.py```:
-   ```
-python manage.py dbshell
-```
+  d. If you're getting database errors, enter this command at the shell prompt in the same directory as ```settings.py```:```python manage.py dbshell```
    If you're able to get a SQL prompt, that means Django can connect to the SQL database.
 
-    e. If you make changes to a Python file but you're not seeing the changes taking effect, you may have to delete all the ```.pyc``` files. To do so, type this:
-   ```
-make nopyc
-```
+  e. If you make changes to a Python file but you're not seeing the changes taking effect, you may have to delete all the ```.pyc``` files. To do so, type this:```make nopyc```
 
 # Known ERROR notifications
- 1. MultipleObjectsReturned: get() returned more than one AppDownloadsByGeoLoc -- it returned 2! 
+1. MultipleObjectsReturned: get() returned more than one AppDownloadsByGeoLoc -- it returned 2! 
 
-    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
+  a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
-    b. list any duplicate country entries per app
-   ```
+  b. list any duplicate country entries per app
+```
    select app_id, geoloc_id, count(*) as c 
    from download_appdownloadsbygeoloc 
    where app_id is not null 
    group by app_id,geoloc_id having c > 1;
-   ```
+```
 
-    c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
-   ```
+  c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
+```
    delete from download_appdownloadsbygeoloc where id in 
    (select max from (select MAX(id) as max, app_id, geoloc_id, count(*) as c 
    from download_appdownloadsbygeoloc 
    where app_id is not null 
    group by app_id,geoloc_id having c > 1) 
    as T);
-   ```
+```
 
- 2. MultipleObjectsReturned: get() returned more than one ReleaseDownloadsByDate -- it returned 2! 
+2. MultipleObjectsReturned: get() returned more than one ReleaseDownloadsByDate -- it returned 2! 
 
-    a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
+  a. log into mysql:  ```mysql -u root --password=PASSWORD cyappstore```
 
-    b. list any duplicate country entries per app
-   ```
+  b. list any duplicate country entries per app
+```
    select release_id, download_releasedownloadsbydate.when, count(*) as c 
    from download_releasedownloadsbydate 
    where release_id is not null 
    group by release_id,download_releasedownloadsbydate.when having c > 1;
-   ```
+```
 
-    c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
-   ```
+  c. arbitrarily select the MAX record id from these duplicate cases and delete those records. _Note: this potentially deletes valid download records and must be repeated if duplicate count is > 2_
+```
    delete from download_releasedownloadsbydate where id in 
    (select max from (select MAX(id) as max, release_id, download_releasedownloadsbydate.when, count(*) as c 
    from download_releasedownloadsbydate 
    where release_id is not null 
    group by release_id,download_releasedownloadsbydate.when having c > 1) 
    as T);
-   ```
+```
 
 # Tips
 
