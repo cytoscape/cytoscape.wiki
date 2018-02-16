@@ -82,3 +82,6 @@ You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy
 ## Known Issues
 
 Some apps that rely on JavaFX may throw exceptions when attempting to load JavaFX classes.
+
+* I think this can be fixed by updating your Java install. Some earlier versions of Java 8 did not ship
+with the JavaFX classes.
