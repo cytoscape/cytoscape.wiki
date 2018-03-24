@@ -6,7 +6,7 @@ Congratulations on completing your app! Now its time to tell the world about it.
 ## Process
 
 ### Email Announcements
-Emails to the [cytoscape-helpdesk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) are a great way to announce your app. Be sure to include a short description of your app, intended use and how to access your app. A nice screenshot is a great way to create interest.
+Emails to the [Cytoscape Helpdesk](https://groups.google.com/forum/#!forum/cytoscape-helpdesk) and [App Developer List](https://groups.google.com/forum/#!forum/cytoscape-app-dev) are a great ways to announce your app. Be sure to include a short description of your app, intended use and how to access your app. A nice screenshot is a great way to create interest.
 
 ### Social Media
 Tweet about your app, and be sure to include @cytoscape for retweets.
