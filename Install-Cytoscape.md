@@ -17,7 +17,7 @@ The system requirements for Cytoscape depend on the size of the networks you wan
 | **Graphics Card** | Integrated video | High-end graphics Card |
 | **Monitor** | XGA (1024X768) | Wide or Dual Monitor |
 
-*Specific system requirements, limitations, and configuration options apply to each platform, as described in the **Release Notes** available on the [[http://www.cytoscape.org/releasenotes.html|Cytoscape]] website.*
+*Specific system requirements, limitations, and configuration options apply to each platform, as described in the **Release Notes** available on the [Cytoscape](http://www.cytoscape.org/releasenotes.html) website.*
 
 ## Process
 
@@ -31,7 +31,7 @@ The system requirements for Cytoscape depend on the size of the networks you wan
 
  * We recommend a 64 bit JDK. While Cytoscape runs with 32 bit Java versions, using a 64 bit Java allows the largest networks to be loaded and enables the fastest network processing. For Windows, the default JRE download provided at java.com is 32 bits regardless of the Windows version. While Cytoscape will run with a 32 bit JRE, it will be limited to loading only small networks. 
 
- * Cytoscape 3.2.1 and later versions fully support Java 8.  We currently recommend Java 8 because [[http://www.oracle.com/technetwork/jp/java/eol-135779.html|Java 7 will not be supported by Oracle after April, 2015]].  Java 8 Oracle distribution can be found [[http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html|here]]. 
+ * Cytoscape 3.2.1 and later versions fully support Java 8.  We currently recommend Java 8 because [Java 7 will not be supported by Oracle after April, 2015](http://www.oracle.com/technetwork/jp/java/eol-135779.html).  Java 8 Oracle distribution can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
 
 For additional information, select the Release Notes button on the Cytoscape web site (http://cytoscape.org).
 
@@ -44,7 +44,7 @@ There are a number of options for downloading and installing Cytoscape. See the 
  * Automatic installation packages exist for Windows, Mac OS X, and Linux platforms -- best for most users.  
  * You can install Cytoscape from a compressed archive distribution.
  * You can build Cytoscape from the source code.
- * You can check out the latest and greatest software from our [[https://github.com/cytoscape/cytoscape|Git repository]].
+ * You can check out the latest and greatest software from our [Git repository](https://github.com/cytoscape/cytoscape).
 
 Cytoscape installations (regardless of platform) containing the following files and directories:
 
