@@ -1,7 +1,7 @@
 # Browse Advanced App Developer Resources
 
 ### Cookbook
-Check out the [Cytoscape 3 App Cookbook](Cytoscape-3-App-Cookbook) for FAQ-style solutions to your app development questions. Complete with code snippets!
+Check out the [Cytoscape 3 App Cookbook](http://wikiold.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_3_App_Cookbook) for FAQ-style solutions to your app development questions. Complete with code snippets!
 
 ### Testing tips
 
