@@ -10,8 +10,7 @@
 ## External Tool Launch Configuration
 
 Instructions are available on the App Dev Ladder:
-http://wiki.cytoscape.org/Cytoscape_3/AppDeveloper/Cytoscape_App_Ladder/Launch_And_Debug_From_Eclipse
-
+https://github.com/cytoscape/cytoscape/wiki/Launch-and-Debug-from-Eclipse
 ## Regular Launch Configuration
 
 These instructions work on Mac and should work on Linux. Windows is probably similar.
