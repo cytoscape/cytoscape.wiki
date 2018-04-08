@@ -15,7 +15,4 @@ Tweet about your app, and be sure to include @cytoscape for retweets.
  * Write a blog post about your app. 
  * Add an announcement to your groups or departments website.
 
-#### Example blog posts
- * The [GeneMania blog](http://blog.genemania.org/) has several posts highlighting the use of the GeneMania app.
- * [Announcement of the STRING Cytoscape plugin](http://string-stitch.blogspot.com/2009/03/string-cytoscape-plugin.html).
- * [Announcement of a new layout algorithm for the AllegroLayout app](http://allegroviva.com/news/first-interactive-graph-layout-for-cytoscape/).
+#### Stale links removed....
