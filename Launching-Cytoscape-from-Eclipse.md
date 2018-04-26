@@ -1,3 +1,5 @@
+
+
 # How to Launch (and Debug, and Profile) Cytoscape from Eclipse
 
 ## There are two ways to launch cytoscape from inside eclipse.
@@ -79,6 +81,7 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 
 To debug from Eclipse, you may need to add all of the Java Projects in the Source tab
 <img src="https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/sourceTab.png" width="550">
+![source tab](sourceTab.png)
 
 You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy :)
 
