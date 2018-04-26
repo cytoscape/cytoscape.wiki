@@ -76,6 +76,9 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Click Apply
 * Click Run
 
+
+To debug from Eclipse, you may need to add all of the Java Projects in the Source tab
+
 You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy :)
 
 ## Known Issues
