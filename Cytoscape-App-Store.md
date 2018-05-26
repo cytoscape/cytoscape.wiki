@@ -121,9 +121,9 @@ The following Python packages are also required. Each can be installed with `sud
 
  * `Django` 2.0.5
  * `mysqlclient` 1.3.12 (aka MySQLdb; can be installed with Debian/Ubuntu's package manager; Django uses this to connect to the MySQL database)
- * `pillow` 1.1.7 (can be installed with Debian/Ubuntu's package manager; needed to scale icon and screenshot image files)
+ * `Pillow` 5.1.0 (can be installed with Debian/Ubuntu's package manager; needed to scale icon and screenshot image files)
    * PIL _must_ be built for JPEG support. At the end of PIL's installation, you'll see a printout titled `PIL 1.1.7 SETUP SUMMARY`. This must list JPEG as supported.
- * django-social-auth 0.7.23 (aka social_auth; allows users to log in with their Google accounts)
+ * ~~~~ django-social-auth 0.7.23 (aka social_auth; allows users to log in with their Google accounts)
  * IPython -- optional (can be installed with Debian/Ubuntu's package manager; very useful for debugging)
 
 ## Testing App Store Software Dependencies
