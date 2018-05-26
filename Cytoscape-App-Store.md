@@ -105,6 +105,7 @@ The following Python packages are also required. Each can be installed with `pip
    * When configuring xapian-bindings, include `--with-python` as below...
 ```
 cd xapian-core 1.4.5
+./configure
 make
 sudo make install
 
