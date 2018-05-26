@@ -95,6 +95,37 @@ The following Python packages are also required. Each can be installed with `pip
  * django-social-auth 0.7.23 (aka social_auth; allows users to log in with their Google accounts)
  * IPython -- optional (can be installed with Debian/Ubuntu's package manager; very useful for debugging)
 
+
+
+### Updated Python 3 Steps:
+ * Python 3.6.2 (apt-get install python3)
+ * xapian-core 1.4.5 and xapian-bindings 1.4.5
+   * https://xapian.org/docs/install.html
+   * May require `sudo apt-get install python3-sphinx` for sphinx module
+   * When configuring xapian-bindings, include `--with-python` as below...
+```
+cd xapian-core 1.4.5
+make
+sudo make install
+
+cd ../xapian-bindings 1.4.5
+./configure --with-python3
+make
+sudo make install
+```
+ * libjpeg 8d (used by PIL) (already installed)
+ * libpng 1.5.14 (also used by PIL) (already installed)
+ * GeoIP 1.4.8 (converts IP addresses to geographical locations)
+
+The following Python packages are also required. Each can be installed with `sudo pip3 install`. 
+
+ * `Django` 2.0.5
+ * `mysqlclient` 1.3.12 (aka MySQLdb; can be installed with Debian/Ubuntu's package manager; Django uses this to connect to the MySQL database)
+ * `pillow` 1.1.7 (can be installed with Debian/Ubuntu's package manager; needed to scale icon and screenshot image files)
+   * PIL _must_ be built for JPEG support. At the end of PIL's installation, you'll see a printout titled `PIL 1.1.7 SETUP SUMMARY`. This must list JPEG as supported.
+ * django-social-auth 0.7.23 (aka social_auth; allows users to log in with their Google accounts)
+ * IPython -- optional (can be installed with Debian/Ubuntu's package manager; very useful for debugging)
+
 ## Testing App Store Software Dependencies
 
 Run the `test_dependencies.py` script like so:
