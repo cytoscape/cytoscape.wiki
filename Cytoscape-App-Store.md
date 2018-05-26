@@ -123,6 +123,7 @@ The following Python packages are also required. Each can be installed with `sud
     * `source myvirtualenv/bin/activate`
        * `pip3 install Django==1.8.19`
        * `pip3 install mysqlclient` (Django uses this to connect to the MySQL database)
+          * If problematic conflicts between versions, consider alternative `pip3 install PyMySQL` and adding these lines to top of django.wsgi: `import pymysql` `pymysql.install_as_MySQLdb()`
        * `pip3 install urllib3`
  * `Pillow` 5.1.0 (can be installed with Debian/Ubuntu's package manager; needed to scale icon and screenshot image files)
    * PIL _must_ be built for JPEG support. At the end of PIL's installation, you'll see a printout titled `PIL 1.1.7 SETUP SUMMARY`. This must list JPEG as supported.
