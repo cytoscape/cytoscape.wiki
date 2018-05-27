@@ -130,6 +130,9 @@ The following Python packages are also required. Each can be installed with `sud
  * `Pillow` 5.1.0 (can be installed with Debian/Ubuntu's package manager; needed to scale icon and screenshot image files)
    * PIL _must_ be built for JPEG support. At the end of PIL's installation, you'll see a printout titled `PIL 1.1.7 SETUP SUMMARY`. This must list JPEG as supported.
  * IPython -- optional (can be installed with Debian/Ubuntu's package manager; very useful for debugging)
+ * Had to install mod_wsgi from source to provide configure param pointing to virtualenv python:
+    * `./configre --with-python=/var/www/CyAppStore/myvirtualenv/bin/python3.6`
+    * Then updated wsgi.conf to point to correct python as well: `sudo vi /etc/apache2/mods-available/wsgi.conf` and enabled `sudo a2enmod wsgi`
 
 ## Testing App Store Software Dependencies
 
