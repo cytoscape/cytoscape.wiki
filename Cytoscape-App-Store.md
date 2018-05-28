@@ -214,11 +214,11 @@ WSGIScriptAlias / /var/www/CyAppStore/django.wsgi
 SITE_PARENT_DIR '/var/www'
 SITE_DIR filejoin(SITE_PARENT_DIR, 'CyAppStore')
 ```
-  To check if these variables are being defined correctly, you can launch a separate Python interpreter and enter these lines:
+  To check if these variables are being defined correctly, you can launch a separate Python interpreter and enter these lines (with = added for syntax):
   ```
 from os.path import join as filejoin
-SITE_PARENT_DIR '/var/www'
-SITE_DIR filejoin(SITE_PARENT_DIR, 'CyAppStore')
+SITE_PARENT_DIR='/var/www'
+SITE_DIR=filejoin(SITE_PARENT_DIR, 'CyAppStore')
 ```
   Then check if the variables ```SITE_PARENT_DIR``` and ```SITE_DIR``` are correct.
 
