@@ -178,6 +178,15 @@ mysql -u USER_NAME DB_NAME < CyAppStoreDbDump.sql```
 
  1. Restart Apache and run the test protocol that's described below.
 
+## SSL for HTTPS
+We are using letsencrypt for our SSL certificate. It should automatically renew every 3 months. Here are its components:
+ * /etc/apache2/sites-available/appstore.conf = VirtualHost information for port 443 access.
+ * /etc/letsencrypt/live/apps.cytoscape.org/ = certificate, etc.
+ * `sudo crontab -e` = auto renew cronjob.
+
+To manually renew the certificate:
+ * `sudo /usr/local/bin/certbot-auto renew --quiet --post-hook "/usr/sbin/service apache2 reload"`
+
 ## Other resources
 In addition to getting the !CyAppStore code up and running along with its dependencies, there are other systems required for a full migration:
  * Server conf file, e.g., httpd.conf or apache2.conf
