@@ -309,6 +309,10 @@ deploy_database {
    as T);
 ```
 
+  d. if this fails to clear the errors, you may need to exlucde this clause from the queries above:
+```
+   where release_id is not null 
+```
 # Tips
 
  * You can reindex the text search engine with this command:
