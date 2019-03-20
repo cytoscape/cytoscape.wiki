@@ -21,8 +21,8 @@ Before you can import the projects into eclipse you need to install the maven-gi
 ### Import Maven Projects
 * Now go back to the Git perspective.
 * We’ll start by importing the API projects.
- * Expand the ```api``` repository
- * Right click on the ```Working Tree``` directory
+ * Expand the ```Working Tree``` repository
+ * Right click on the ```api``` directory
  * Select ```Import Projects…```
  * Select all the projects and click Finish -- loading projects may take a while.
 ![](https://cloud.githubusercontent.com/assets/1418193/15755663/a5c26c72-28b2-11e6-96c2-16651b76e9e3.png)
