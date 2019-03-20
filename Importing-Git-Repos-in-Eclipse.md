@@ -1,7 +1,7 @@
 This is assuming you have already [followed the README](https://github.com/cytoscape/cytoscape) to clone the repositories and can get a successful build on the command line using maven.
 
 ### Installing Eclipse and Adding Git Repo
-* Download latest version of eclipse, probably “eclipse for java developers”, from eclipse.org/downloads.
+* Download latest version of eclipse, probably “eclipse for java developers”, from [eclipse.org/downloads](https://eclipse.org/downloads).
 * Unpack the archive and run eclipse.
 * Go to the git perspective: ```Window > Perspective > Open Perspective…```.
 * In the ```Git Repositories``` view, select ```Add an existing local git repository to this view``` from the icon options.
