@@ -73,6 +73,7 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
   * `org.apache.karaf-jass-boot-4.2.0-SNAPSHOT.jar`
   * `org.apache.karaf.main-4.2.0-SNAPSHOT.jar`
   * `org.osgi.core-6.0.0.jar`
+* And like in the screenshot, also add JRE System Library to Bootstrap Entries (via Advanced...) and model-impl_impl to User Entries (via Add Projects...).
 
 <img src="https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/07.png" width="550">
 
