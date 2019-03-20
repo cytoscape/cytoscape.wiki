@@ -43,6 +43,7 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 
 * Click on the Main tab (probably already open)
 * Give the run configuration a name such as “Cytoscape_HEAD”
+* Browse to select the "model-impl_impl" Project (note: different from old screenshot)
 * In the “Main class” field enter the following:
   * `org.cytoscape.launcher.internal.Launcher`
 * Click on the Arguments tab
@@ -65,7 +66,7 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 **Note:  these instructions changed for v3.7 with karaf update**
 * Navigate to 
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/boot`
-* Select the following jar files
+* Select the following jar files (or later versions, if listed)
   * `branding-3.7.0-SNAPSHOT.jar`
   * `org.apache.karaf-launcher-3.7.0-SNAPSHOT.jar`
   * `org.apache.karaf-diagnostic-boot-4.2.0-SNAPSHOT.jar`
