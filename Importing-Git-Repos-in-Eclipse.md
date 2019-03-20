@@ -15,6 +15,7 @@ Before you can import the projects into eclipse you need to install the maven-gi
 * Select ```Maven > Check out Maven projects from SCM``` and click Next.
 * In the dialog click the link that says ```Find more SCM connectors in the m2e marketplace```.
 * Find and select ```m2e-egit```, then install by clicking Finish and then clicking through subsequent dialogs.
+* _NOTE: If this fails, try File>Install New Software... Work with: https://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-egit/0.15.1/N/0.15.1.201806191431/ and then install._
 * Restart Eclipse.
 
 ### Import Maven Projects
