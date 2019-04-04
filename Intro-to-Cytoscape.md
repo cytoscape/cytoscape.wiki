@@ -16,7 +16,7 @@ Cytoscape supports many use cases in molecular and systems biology, genomics, an
  * Perform advanced analysis and modeling using Cytoscape Apps
  * Visualize and analyze human-curated pathway datasets such as WikiPathways, Reactome, and KEGG
 
-#### Social Science=
+#### Social Science
 Cytoscape is used by social scientists to:
  * Visualize and analyze large social networks of interpersonal relationships
  * Assemble social networks from tables and forms
