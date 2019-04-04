@@ -21,5 +21,5 @@ Go to [[https://github.com/cytoscape/cytoscape-app-samples]] and click on the *F
 * Click the drop-down menu and set it to *git*, and paste your forked repository URL into the text box, click Finish.
 
 
-Okay! You're all done importing your GitHub repository. You'll see all the sample apps the left.
+Okay! You're all done importing your GitHub repository. You'll see all the sample apps on the left.
 
