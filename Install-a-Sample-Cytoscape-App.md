@@ -1,5 +1,5 @@
 
-### Install the app
+## Install the app
 
 When the build has finished the *target* folder contains the App jar file.
 The *target* folder is located in the project folder alongside the *pom.xml* file. 
@@ -29,8 +29,14 @@ If you are using MacOS or Linux then you can avoid having to copy the jar file e
 
 To find the full path to the App jar file select the jar file in Eclipse and press *Alt + Enter*. The Resource Properties dialog will open and the full system path to the file is shown as the first entry in the dialog.
 
-### 3. Run your app
+### Installing using the Cytoscape UI
+
+It is also possible to load the sample App from the Cytoscape UI.
+This is the way end-users install from the App Store.
+
+
+## Run your app
 
 * Open Cytoscape. In the *Apps* menu, go to *Samples*, then choose *Create Network View*.
-* Your app will create a network view and a new node. 
-* You just built an app and ran it in Cytoscape.
+* Your App will create a network view and a new node. 
+* You just ran your App in Cytoscape.
