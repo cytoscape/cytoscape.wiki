@@ -65,33 +65,3 @@ The message `Listening for transport dt_socket at address: 12345` will appear in
 Here is a nice tutorial on how to use the Eclipse debugger: [Java Debugging with Eclipse](http://www.vogella.com/tutorials/EclipseDebugging/article.html).
 
 The Eclipse Java debugger supports a very nice feature called Hotswap. The debugger allows you to make changes to your code, compile them and run them without leaving the debugger or needing to restart Cytoscape. Simply edit some code and save the file and the new code should replace the old code in the debug session. Keep in mind that this only works with edits that do not change top level declarations. For example if you add a parameter to a public method or add a field to a class then the debugger will inform you that it cannot replace the old code. When this happens you will have start a new debug session.
-
-### Troubleshooting
- 
-It is important to disconnect the debugging process when finishing executing Cytoscape.  This will happen naturally when the program exits gracefully, but during the debug process, it is common to terminate execution without going through the proper quit procedure.  As a result, this can leave an orphaned process listening on port **12345**.  The next time you try to execute you’ll see an error at start up as you attempt to open a second connection on the same port.
-
-```
-ERROR: transport error 202: bind failed: Address already in use
-ERROR: JDWP Transport dt_socket failed to initialize, TRANSPORT_INIT(510)
-JDWP exit error AGENT_ERROR_TRANSPORT_INIT(197): No transports initialized [debugInit.c:750]
-FATAL ERROR in native method: JDWP No transports initialized, jvmtiError=AGENT_ERROR_TRANSPORT_INIT(197)
-/Applications/Cytoscape_v3.5.0-RC2/cytoscape.sh: line 80:  3052 Abort trap: 6           $script_path/framework/bin/karaf "$@"
-```
-
-
-**For Mac / Linux / Unix users:**
-
-If you encounter this error, you can query the list of open files (lsof) that are listening to a our  debug TCP port with this command from a terminal:
-
-```	lsof -t -i :12345```
-
-To quickly find and kill the process that is causing the problem, you can run:
-
-```	kill -9 $(lsof -t -i :12345)   ```
-
-**For Windows users:**
-
-
-```	netstat -aon | findstr :12345   ```
-
-```	taskkill /F /PID XXX	 ``` *(where XXX is replaced by the process id)* 
