@@ -12,6 +12,7 @@ This ladder teaches essential skills for developing Cytoscape Apps. **Start at t
  * Launch and Debug your App
    * [[Using Eclipse|Launch and Debug from Eclipse]]
    * [[Using Intellij|Launch and Debug from Intellij]]
+   * [[Troubleshooting|Troubleshooting Cytoscape Debug]]
  * [[Introduction to app development|Intro to App Dev]]
  * Build and run a Sample Cytoscape App
    * [[Using Eclipse|Build and Run a SampleApp]]
