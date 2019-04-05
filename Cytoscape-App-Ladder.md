@@ -18,7 +18,7 @@ This ladder teaches essential skills for developing Cytoscape Apps. **Start at t
    * [[Using Eclipse|Build and Run a SampleApp]]
    * [[Using Intellij|Build and Run a SampleApp from Intellij]]
  * [[Setup for Cytoscape app development|Setup Cytoscape App Development]]
- * Install an IDE
+ * Choose and Install an IDE
    * [[Install Eclipse|How to Install Eclipse]]
    * [[Install Intellij|How to Install Intellij]]
  * [[Get started with Git and GitHub | Get Started with Git]]
