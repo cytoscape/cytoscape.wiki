@@ -4,10 +4,6 @@ This page describes:
  * How to launch Cytoscape with your App from inside Intellij.
  * How to debug your app using the Intellij debugger.
 
-<!-- 
-Here is an alternative to this method: 
-https://github.com/cytoscape/cytoscape/wiki/Launching-Cytoscape-from-Eclipse 
--->
 I presume you have [[installed your App using a symlink](Install-a-Sample-Cytoscape-App#installing-using-a-symbolic-link).
 
 ## Launching Cytoscape 
@@ -80,4 +76,4 @@ We will be defining a configuration for debugging our App.
 
 ### The Intellij Debugger
 
-Here is a nice tutorial on how to use the Eclipse debugger: [Java Debugging with Intellij](https://www.jetbrains.com/help/idea/debugging-code.html)
+Here is a nice tutorial on how to use the Intellij debugger: [Java Debugging with Intellij](https://www.jetbrains.com/help/idea/debugging-code.html)
