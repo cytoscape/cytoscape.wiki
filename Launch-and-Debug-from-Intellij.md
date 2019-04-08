@@ -44,7 +44,7 @@ Listening for transport dt_socket at address: 12345
 #### ...from the Intellij IDE
 
 * From the main menu select **Run** and **Edit Configurations...**
-* In the upper left corner select '+', you will be prompted to **Add a New Configuration**, select **Bash**
+* In the upper left corner select '+', you will be prompted to **Add a New Configuration**, select **Bash** (This requires the **BashSupport** plugin)
 * You will be provided with a dialog for the configuration.
   * Set the name to something appropriate: **Cytoscape 3**
   * Script: **navigate to location of cytoscape.sh**
