@@ -57,7 +57,6 @@ Cytoscape should launch and you should see the console output in the **Run** pan
 
 ### Debugging your App
 
-
 #### ...from the Intellij IDE
 
 We will be defining a configuration for debugging our App.
@@ -69,10 +68,12 @@ We will be defining a configuration for debugging our App.
   * Debugger mode: **Attach to remote JVM**
   * Host: **localhost**, Port: **12345**
   * Command line args: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=12345
-  * Use module classpath: <no module>
+  * Use module classpath: `<no module>`
   * Before launch: **+**
+    * **Run Maven Goal**
     * Working directory: **.../cytoscape-app-samples/sample-create-network-view**
     * Command line: **compile**
+* From the main menu select **Run** and **Debug Cytoscape 3**
 
 ### The Intellij Debugger
 
