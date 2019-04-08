@@ -4,7 +4,7 @@ This page describes:
  * How to launch Cytoscape with your App from inside Intellij.
  * How to debug your app using the Intellij debugger.
 
-I presume you have [[installed your App using a symlink](Install-a-Sample-Cytoscape-App#installing-using-a-symbolic-link).
+I presume you have [installed your App using a symlink](Install-a-Sample-Cytoscape-App#installing-using-a-symbolic-link).
 
 ## Launching Cytoscape 
 
