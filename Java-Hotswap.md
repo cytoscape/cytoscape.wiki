@@ -1,7 +1,7 @@
 Java supports and Cytoscape makes use of a very nice feature called Hotswap. 
 When the App jar file is generated into the  ~/CytoscapeConfiguration/3/apps/installed/ folder (either by symlink or some other means) Cytoscape will detect that change and update the App.
 ![Cytoscape update the App](file:///home/fred/Videos/cytoscape_app_autoupdate.gif)
-This can be observed by watching the Cytoscape status bar. 
+This can be observed by **watching the Cytoscape status bar**. 
 
 The IDE debugger allows you to make changes to your code, compile them and run them without leaving the debugger or needing to restart Cytoscape. 
 Keep in mind that this only works with edits that do not change top level declarations. 
