@@ -27,7 +27,7 @@ Rather it prints the default debug port number and waits for a connection.
 #### From the command line
 * In Windows:
 ```powershell
-cytoscape.sh debug
+cytoscape.bat debug
 ```
 * In Linux/Mac:
 ```bash
