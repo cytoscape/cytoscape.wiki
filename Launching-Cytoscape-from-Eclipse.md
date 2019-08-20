@@ -18,7 +18,7 @@ https://github.com/cytoscape/cytoscape/wiki/Launch-and-Debug-from-Eclipse
 These instructions work on Mac and should work on Linux. Windows is probably similar.
 
 * Start by building Cytoscape from source.
-* Launch Cytoscape normally using the cytoscape.sh script. Or if you already have an external tool launch configuration use it to launch cytoscape.
+* Launch Cytoscape normally using the cytoscape.sh script.
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/cytoscape.sh`
 * Open a Terminal
 * Run this command
@@ -59,20 +59,17 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 * Add the following argument to the VM arguments (very important!!!)
   * `-Dkaraf.lock=false`
 * Click on the Classpath tab
-* Click on “Bootstrap Entries”
+* Click on “Bootstrap Entries” (or "Classpath Entries")
 * Click on “Add External JARs…”
 
 ![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/06.png)
 **Note:  these instructions changed for v3.7 with karaf update**
 * Navigate to 
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/boot`
-* Select the following jar files (or later versions, if listed)
-  * `branding-3.7.0-SNAPSHOT.jar`
-  * `org.apache.karaf-launcher-3.7.0-SNAPSHOT.jar`
-  * `org.apache.karaf-diagnostic-boot-4.2.0-SNAPSHOT.jar`
-  * `org.apache.karaf-jass-boot-4.2.0-SNAPSHOT.jar`
-  * `org.apache.karaf.main-4.2.0-SNAPSHOT.jar`
-  * `org.osgi.core-6.0.0.jar`
+  * Select all the jar files in this folder
+* If using Java 11 navigate to 
+  * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/jdk9plus`
+  * Select all the jar files in this folder
 * And like in the screenshot, also add JRE System Library to Bootstrap Entries (via Advanced...) and model-impl_impl to User Entries (via Add Projects...).
 * Click Apply
 * Click Run
