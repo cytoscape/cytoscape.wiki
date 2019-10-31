@@ -6,7 +6,7 @@ This step will describe how to submit your Cytoscape App to the Cytoscape App St
 ## Process
 
 ### Submit your app
- * Navigate to the [[http://apps.cytoscape.org/ | App Store]]
+ * Navigate to the [[App Store | http://apps.cytoscape.org/]]
  * Click on the **Submit an App** drop-down and select **Submit a 3.0 App**. ***Note:*** 2.x App submissions are not possible via the App Store
  * Sign in with your Google ID
  * Follow the steps to submit your app
