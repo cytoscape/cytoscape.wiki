@@ -85,4 +85,6 @@ You can now run/debug/profile Cytoscape directly from the eclipse toolbar. Enjoy
 Some apps that rely on JavaFX may throw exceptions when attempting to load JavaFX classes.
 
 * I think this can be fixed by updating your Java install. Some earlier versions of Java 8 did not ship
-with the JavaFX classes.
+with the JavaFX classes.   (This is the old case, with early Java 8.)
+* Starting in v. 3.8 of Cytoscape, Java 11 is required.  JavaFX 13 must be loaded separately.
+* The Eclipse project has a project property specifying the Java version.  If this doesn't agree with the version specified in the POM, confusing compiler errors will result.
