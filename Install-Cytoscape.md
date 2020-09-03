@@ -8,8 +8,6 @@ Cytoscape is a Java application verified to run on the Linux, Windows, and Mac O
 
 The system requirements for Cytoscape depend on the size of the networks you want to load, view and manipulate.
 
-*Note that as of Cytoscape v3.2, networks are loaded faster and in less memory than with previous versions. While this is good news, networks created on v3.2 on a given memory configuration (e.g., 1GB) may not be loadable by prior Cytoscape versions on the same memory configuration.*
-
 | Component | Small Network Visualization | Large Network Analysis/Visualization |
 | ---------- | -------------------------- | ------------------------------------ |
 | **Processor** | 1GHz | As fast as possible, with multiple cores |
@@ -23,15 +21,11 @@ The system requirements for Cytoscape depend on the size of the networks you wan
 
 ### Install Java
 
-**Cytoscape requires Java 7 or later.** 
+**Cytoscape 3.7 requires Java 8 or later.** 
 
- * You need to install Java Development Kit (JDK), instead of JRE.
+**Cytoscape 3.8 requires Java 11 or later.** 
 
- * While Cytoscape versions prior to v3.2 run on Java 6, Oracle and other JVM suppliers have dropped Java 6 support. Consequently, Cytoscape v3.2 and later don't support Java 6 either.
-
- * We recommend a 64 bit JDK. While Cytoscape runs with 32 bit Java versions, using a 64 bit Java allows the largest networks to be loaded and enables the fastest network processing. For Windows, the default JRE download provided at java.com is 32 bits regardless of the Windows version. While Cytoscape will run with a 32 bit JRE, it will be limited to loading only small networks. 
-
- * Cytoscape 3.2.1 and later versions fully support Java 8.  We currently recommend Java 8 because [Java 7 will not be supported by Oracle after April, 2015](http://www.oracle.com/technetwork/jp/java/eol-135779.html).  Java 8 Oracle distribution can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). 
+ * You need to install a Java Development Kit (JDK), instead of JRE. If you want your App to support the older 3.7 version of Cytoscape then you should install Java 8. Otherwise it is recommend to install Java 11.
 
 For additional information, select the Release Notes button on the Cytoscape web site (http://cytoscape.org).
 
@@ -50,10 +44,10 @@ Cytoscape installations (regardless of platform) containing the following files 
 
 | File/Directory | Description |
 | ----- | ----- |
-|`p/Cytoscape_v3.2.0`|Cytoscape program files, startup scripts, and default location for session files|
-|`p/Cytoscape_v3.2.0/Cytoscape.vmoptions`|Cytoscape memory configuration settings|
-|`p/Cytoscape_v3.2.0/sampleData`|Preset networks as described in the embedded README.txt file|
-|`p/Cytoscape_v3.2.0/framework`|Cytoscape program files|
+|`p/Cytoscape_v3.8.0`|Cytoscape program files, startup scripts, and default location for session files|
+|`p/Cytoscape_v3.8.0/Cytoscape.vmoptions`|Cytoscape memory configuration settings|
+|`p/Cytoscape_v3.8.0/sampleData`|Preset networks as described in the embedded README.txt file|
+|`p/Cytoscape_v3.8.0/framework`|Cytoscape program files|
 |`u/CytoscapeConfiguration`|Cytoscape properties and program cache files|
 |`u/CytoscapeConfiguration/cytoscape3.props`|Cytoscape configuration settings|
 
