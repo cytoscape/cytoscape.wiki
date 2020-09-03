@@ -16,12 +16,14 @@ Pick your favorite IDE.
 
 #### Import the GitHub Repository into Eclipse
 
-* In Eclipse, go to the *File* menu and choose *Import*.
-* Click the *Maven* folder, then select *Check out Maven Projects from SCM*. Click *Next*.
-* Click *m2e Marketplace*.
-* Search for "egit", click *m2e-egit* to check it, and then click Finish and install egit. You will need to restart Eclipse.
-* Once egit is installed and Eclipse re-opens, navigate to *File > Import*, then click *Maven* and *Check out Maven Projects from SCM*.
-* Click the drop-down menu and set it to *git*, and paste your forked repository URL into the text box, click Finish.
+* Open the **Git** perspective. Go to the main menu and select **Window > Perspective > Open Perspective > Other > Git**.
+* In the **Git Repositories** Panel select **Clone a Repository**. The **Clone Git Repository** wizard will open. (Note if you have already cloned the repository then select **Add a Repository** instead.)
+* Enter or paste the forked repository URL into the URI field. You may also need to enter your Github login info. Click Next and Finish.
+* The **cytoscape-app-samples** repository should now be visible in the **Git Repositories** panel.
+* Right-click the **cytoscape-app-samples** repository and select **Import Projects**.
+* The **Import** dialog should open and you should see a list of all the sample projects. The **Import As** column should say **Maven** for all the projects. Click **Finish**.
+* Open the **Java** perspective. You should see all the sample projects in the **Package Explorer** panel.
+
 
 #### Open the GitHub Repository with Intellij
 
