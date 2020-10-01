@@ -15,7 +15,7 @@ This series teaches essential skills for developing Cytoscape Apps. **Start at t
  1. Launch and Debug your App : from [[Eclipse|Launch and Debug from Eclipse]] or from [[Intellij|Launch and Debug from Intellij]]
    * [[Troubleshooting|Troubleshooting Cytoscape Debug]]
    * [[Hot Swap|Java Hotswap]]
- 11. [[Browse advanced app development resources|Advanced App Dev Resources]]
+ 12. [[Browse advanced app development resources|Advanced App Dev Resources]]
  1. [[Collect user feedback|Collect User Feedback]]
  1. [[Prepare documentation|Prepare App Documentation]]
  1. [[Submit your app to the App Store|Submit App]]
