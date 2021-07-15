@@ -1,3 +1,5 @@
+## New Features and Enhancements in Cytoscape 3.9
+
 * Network Renderer
   * The network view now supports native resolution on 4K Ultra-HD and Retina displays.
   * New visual property for haystack edges. A haystack edge is drawn as a straight line from the source node to the target node, randomly placed along some angle from each node’s centre. In this manner, many parallel haystack edges make a tight bundle, especially when semi-transparent. This makes haystack edges an effective way to visualise graphs with a high number of parallel edges. 
