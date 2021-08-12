@@ -1,4 +1,4 @@
-The Cytoscape YouTube channel hosts videos demoing the key features, tutorials, and automation examples: https://www.youtube.com/channel/UCv6auk9FK4NgXiXiqrDLccw.  Here's how to record videos and processes them for the YouTube channel:
+The [Cytoscape YouTube channel](https://www.youtube.com/channel/UCv6auk9FK4NgXiXiqrDLccw) hosts videos demoing the key features, tutorials, and automation examples.  Here's how to record videos and processes them for the YouTube channel:
 
 ## Mac
 ### Recording
