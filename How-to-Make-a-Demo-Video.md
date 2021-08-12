@@ -1,15 +1,13 @@
 The [Cytoscape YouTube channel](https://www.youtube.com/channel/UCv6auk9FK4NgXiXiqrDLccw) hosts videos demoing the key features, tutorials, and automation examples.  Here's how to record videos and processes them for the YouTube channel:
 
-## Mac
-### Recording
-1. Launch QuickTime Player
+### Recording (QuickTime on Mac)
 1. File > New Screen Recording
 1. Use pull down to set microphone and show mouse clicks
 1. Start recording; drag window frame
 1. _Try to make an efficient and focused video on a single topic, ideally ~2 or 3 minutes in length; not over 5 minutes._
 1. Stop recording (see toolbar icon)
 
-### Editing
+### Editing (QuickTime on Mac)
 1. Edit: Trim (optional)
 1. Edit: Add clip to end: [ThankYou_5s.mp4](https://www.dropbox.com/s/pvszymhr5sttwad/ThankYou_5s.mp4?dl=0)
 1. File: Close (will prompt Export As...)
