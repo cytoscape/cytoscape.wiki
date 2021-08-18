@@ -4,38 +4,12 @@ This step will give you an introduction to what Cytoscape is, how it is used, an
 ### What is Cytoscape?
 Cytoscape is an open source software platform for visualizing molecular interaction networks and biological pathways and integrating these networks with annotations, gene expression profiles and other state data. Although Cytoscape was originally designed for biological research, now it is a general platform for complex network analysis and visualization. Cytoscape core distribution provides a basic set of features for data integration, analysis, and visualization. Additional features are available as Apps. Apps are available for network and molecular profiling analyses, new layouts, additional file format support, scripting, and connection with databases. They may be developed by anyone using the Cytoscape open API based on Java™ technology and App community development is encouraged. Most of the Apps are freely available from [Cytoscape App Store](http://apps.cytoscape.org/).
 
-### What is Cytoscape used for?
-Cytoscape is a general network analysis tool, and can therefor be used to analyze network data from many areas of research:
-
-#### Biology
-Cytoscape supports many use cases in molecular and systems biology, genomics, and proteomics:
-
- * Load molecular and genetic interaction data sets in many standards formats
- * Project and integrate global datasets and functional annotations
- * Establish powerful visual mappings across these data
- * Perform advanced analysis and modeling using Cytoscape Apps
- * Visualize and analyze human-curated pathway datasets such as WikiPathways, Reactome, and KEGG
-
-#### Social Science
-Cytoscape is used by social scientists to:
- * Visualize and analyze large social networks of interpersonal relationships
- * Assemble social networks from tables and forms
- * Gather social interactions from the web by variety of web service APIs with scripting languages and save it in standard data file formats. Cytoscape supports most of the standard file formats
- * Calculate network statistics using Apps
- * Use with other tools, such as R with sna/ igraph package or NetworkX, for more advanced analysis
-
-#### General Complex Network Analysis
-Cytoscape is domain-independent and therefore is a powerful tool for complex network analysis in general:
- * Calculate statistics for networks by Apps such as NetworkAnalyzer or CentiScaPe
- * Find shortest path
- * Find clusters by various kinds of algorithms
- * Use with other tools for more advanced analysis
- * Perform advanced network analysis in popular tools, including igraph, Pajek, or GraphViz and import it to Cytoscape as standard file formats like GraphML
-
 -----
-#### Introductory Presentations and Tutorials
+### Introductory Presentations and Tutorials
+
 Find online slides introducing Cytoscape and Network Biology, in addition to hands-on exercises here:
 https://github.com/cytoscape/cytoscape-tutorials/wiki#introduction
+
 -----
 
 ### The Cytoscape Community
