@@ -33,6 +33,10 @@ Cytoscape is domain-independent and therefore is a powerful tool for complex net
  * Perform advanced network analysis in popular tools, including igraph, Pajek, or GraphViz and import it to Cytoscape as standard file formats like GraphML
 
 -----
+#### Introductory Presentations and Tutorials
+Find online slides introducing Cytoscape and Network Biology, in addition to hands-on exercises here:
+https://github.com/cytoscape/cytoscape-tutorials/wiki#introduction
+-----
 
 ### The Cytoscape Community
 Cytoscape has an active and diverse community of developers and users. Communication happens mostly via mailing lists and social media:
