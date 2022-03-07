@@ -3,10 +3,11 @@
 ### Overview
 
 This page describes:
- * How to launch Cytoscape with your App from inside Eclipse.
- * How to debug your app using the Eclipse debugger.
+ * How to launch Cytoscape with your App as an external tool from inside Eclipse.
+ * How to debug your app using the Eclipse remote debugger.
 
-Here is a recommended alternative to this method: https://github.com/cytoscape/cytoscape/wiki/Launching-Cytoscape-from-Eclipse
+Here is a recommended alternative to this method:
+https://github.com/cytoscape/cytoscape/wiki/Launching-Cytoscape-from-Eclipse
 
 ### Launching Cytoscape from inside Eclipse
 
