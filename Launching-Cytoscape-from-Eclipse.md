@@ -57,16 +57,16 @@ These instructions work on Mac and should work on Linux. Windows is probably sim
 
 * Add the following argument to the VM arguments (very important!!!)
   * `-Dkaraf.lock=false`
-* Click on the Classpath tab
+* Click on the "Classpath" tab (may be called "Dependencies" in newer versions of Eclipse)
 * Click on “Bootstrap Entries” (or "Classpath Entries")
 * Click on “Add External JARs…”
 
 ![](https://github.com/cytoscape/cytoscape/wiki/images/launch_eclipse/06.png)
-**Note:  these instructions changed for v3.7 with karaf update**
+
 * Navigate to 
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/boot`
   * Select all the jar files in this folder
-* If using Java 11 navigate to 
+* If using Java 11 or higher navigate to 
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/framework/lib/jdk9plus`
   * Select all the jar files in this folder
 * And like in the screenshot, also add JRE System Library to Bootstrap Entries (via Advanced...) and model-impl_impl to User Entries (via Add Projects...).
