@@ -17,7 +17,6 @@ https://github.com/cytoscape/cytoscape/wiki/Launch-and-Debug-from-Eclipse
 
 These instructions work on Mac and should work on Linux. Windows is probably similar.
 
-* Start by building Cytoscape from source.
 * Launch Cytoscape normally using the cytoscape.sh script.
   * `git/cytoscape/cytoscape/gui-distribution/assembly/target/cytoscape/cytoscape.sh`
 * Open a Terminal
