@@ -4,5 +4,5 @@ Cytoscape 3.0 has a  clearly defined, simplified API. API jars are strictly sepa
 
 For a jumpstart to app development, see the [[Cytoscape App Ladder]].
 
-And the Javadocs are here: [Javadocs](http://code.cytoscape.org/javadoc/SNAPSHOT/index.html?overview-summary.html)
+And the Javadocs are here: [Javadocs](https://cytoscape.org/javadoc/current_release/index.html?overview-summary.html)
 
