@@ -33,4 +33,4 @@ If you've developed Cytoscape plugins/apps before, then you will notice quite a 
 
 ### Resources
 
- * [Javadocs](http://code.cytoscape.org/jenkins/job/cytoscape-3-javadoc/javadoc/)
+ * [Javadocs](https://cytoscape.org/javadoc/current_release/index.html?overview-summary.html)
