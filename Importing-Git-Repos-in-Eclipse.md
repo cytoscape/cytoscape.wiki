@@ -9,15 +9,6 @@ This is assuming you have already [followed the README](https://github.com/cytos
 * Select all the cytoscape repositories and click ```Finish```. The Git Repositories view should now look something like this:
 ![](https://cloud.githubusercontent.com/assets/1418193/15755424/988d040a-28b1-11e6-88a8-9029d8b33329.png)
 
-### Maven plugin for Eclipse
-Before you can import the projects into eclipse you need to install the maven-git bridge plugin.
-* Go to ```File > Import…```.
-* Select ```Maven > Check out Maven projects from SCM``` and click Next.
-* In the dialog click the link that says ```Find more SCM connectors in the m2e marketplace```.
-* Find and select ```m2e-egit```, then install by clicking Finish and then clicking through subsequent dialogs.
-* _NOTE: If this fails, try Help>Install New Software... Work with: https://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-egit/0.15.1/N/0.15.1.201806191431/ and then install._
-* Restart Eclipse.
-
 ### Import Maven Projects
 * Now go back to the Git perspective.
 * We’ll start by importing the API projects.
@@ -26,7 +17,7 @@ Before you can import the projects into eclipse you need to install the maven-gi
  * Select ```Import Projects…```
  * Select all the projects and click Finish -- loading projects may take a while.
 ![](https://cloud.githubusercontent.com/assets/1418193/15755663/a5c26c72-28b2-11e6-96c2-16651b76e9e3.png)
-* If you go to the ```Package Explorer``` in the Java perspective you should see all the projects, and there shouldn’t be any compile errors. _Note: it may take a minute for the folder icons to acquire the maven "M"._  You can find most Eclipse icons described [here](http://help.eclipse.org/mars/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/ref-icons.htm).
+* If you go to the ```Package Explorer``` in the Java perspective you should see all the projects, and there shouldn’t be any compile errors. You can find most Eclipse icons described [here](http://help.eclipse.org/mars/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/ref-icons.htm).
 * If the ```Package Explorer``` shows compilation errors, it could be that the ```api``` repository has a defective ```taglets``` sub-project. Close the ```taglets``` project and rebuild via ```Project > Clean```.
 
 ### Review and Repeat
