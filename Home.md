@@ -24,4 +24,4 @@ This is the primary source for software developer documentation for Cytoscape 3.
 
 
 -----
-The [original Cytoscape wiki](http://wiki.cytoscape.org) contains hordes of old, outdated and just-plain-wrong pages. Visit with caution and only transfer over current and useful pages.
+The [original Cytoscape wiki](https://wikiold.cytoscape.org) contains hordes of old, outdated and just-plain-wrong pages. Visit with caution and only transfer over current and useful pages.
